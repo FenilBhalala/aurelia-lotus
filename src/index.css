@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: #FAF8F4;
+}
+
+/* FLOWER ANIMATION */
+
+@keyframes flowerEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(35px) scale(0.85);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.hero-flower {
+  animation: flowerEntrance 1s ease-out both;
+  filter: drop-shadow(0 20px 35px rgba(0, 0, 0, 0.2));
+}
+
+
+/* TEXT ANIMATION */
+
+@keyframes textEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-text {
+  animation: textEntrance 0.8s ease-out both;
+}
