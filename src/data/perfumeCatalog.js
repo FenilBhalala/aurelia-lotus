@@ -7,7 +7,7 @@ export const PERFUME_CATALOG = [
     concentration: "32% Extrait Pur",
     longevity: "10–12 Hours",
     maceration: "90-Day Small Batch",
-    bottleImage: "/images/Perfume bottle 3.png",
+    bottleImage: "./images/Perfume bottle 3.png",
     sizes: [
       { label: "50 ml", price: 120 },
       { label: "100 ml", price: 185 },
@@ -26,7 +26,7 @@ export const PERFUME_CATALOG = [
     concentration: "32% Extrait Pur",
     longevity: "10–12 Hours",
     maceration: "90-Day Small Batch",
-    bottleImage: "/images/Perfume bottle 4.png",
+    bottleImage: "./images/Perfume bottle 4.png",
     sizes: [
       { label: "50 ml", price: 127 },
       { label: "100 ml", price: 195 },
@@ -45,7 +45,7 @@ export const PERFUME_CATALOG = [
     concentration: "30% Extrait Pur",
     longevity: "10–13 Hours",
     maceration: "75-Day Small Batch",
-    bottleImage: "/images/Perfume bottle 2.png",
+    bottleImage: "./images/Perfume bottle 2.png",
     sizes: [
       { label: "50 ml", price: 114 },
       { label: "100 ml", price: 175 },
@@ -64,7 +64,7 @@ export const PERFUME_CATALOG = [
     concentration: "32% Extrait Pur",
     longevity: "12–14 Hours",
     maceration: "90-Day Small Batch",
-    bottleImage: "/images/Perfume bottle 1.png",
+    bottleImage: "./images/Perfume bottle 1.png",
     sizes: [
       { label: "50 ml", price: 137 },
       { label: "100 ml", price: 210 },
@@ -83,7 +83,7 @@ export const PERFUME_CATALOG = [
     concentration: "32% Extrait Pur",
     longevity: "12–15 Hours",
     maceration: "90-Day Small Batch",
-    bottleImage: "/images/Perfume bottle 5.png",
+    bottleImage: "./images/Perfume bottle 5.png",
     sizes: [
       { label: "50 ml", price: 143 },
       { label: "100 ml", price: 220 },

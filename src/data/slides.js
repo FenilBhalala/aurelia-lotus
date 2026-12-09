@@ -7,7 +7,7 @@
       "A delicate floral embrace that captures the warmth of tropical gardens and the beauty of timeless elegance.",
     notes: "Plumeria Blossom · Warm Amber · Madagascar Vanilla",
     price: "₹185",
-    image: "images/Frangipani.png",
+    image: "./images/Frangipani.png",
     background:
       "radial-gradient(ellipse at center, #a5002b 0%, #790019 45%, #320009 100%)",
     deepBg: "#260007",
@@ -24,7 +24,7 @@
       "An enchanting white floral fragrance inspired by the delicate beauty of jasmine blossoms.",
     notes: "Night-Blooming Jasmine · White Tea · Soft Musk",
     price: "₹195",
-    image: "images/Jasmine.png",
+    image: "./images/Jasmine.png",
     background:
       "radial-gradient(ellipse at center, #45613b 0%, #263b25 50%, #101b13 100%)",
     deepBg: "#0d1610",
@@ -41,7 +41,7 @@
       "Discover the calming beauty of lavender, where soft floral notes meet an unforgettable elegance.",
     notes: "Provence Lavender · Bergamot Zest · Tonka Bean",
     price: "₹175",
-    image: "images/lavender.png",
+    image: "./images/lavender.png",
     background:
       "radial-gradient(ellipse at center, #76519d 0%, #49306f 50%, #20152f 100%)",
     deepBg: "#180f24",
@@ -58,7 +58,7 @@
       "An expressive floral composition celebrating passion, sophistication and the eternal beauty of roses.",
     notes: "Damask Rose · Pink Peppercorn · Oud Wood",
     price: "₹210",
-    image: "images/Rose.png",
+    image: "./images/Rose.png",
     background:
       "radial-gradient(ellipse at center, #c52e43 0%, #861326 50%, #350811 100%)",
     deepBg: "#29060d",
@@ -75,7 +75,7 @@
       "A rich and exotic floral experience with warm golden notes and an irresistibly luxurious character.",
     notes: "Comoros Ylang-Ylang · Neroli · Sandalwood",
     price: "₹220",
-    image: "images/Ylang-Ylang.png",
+    image: "./images/Ylang-Ylang.png",
     background:
       "radial-gradient(ellipse at center, #a68a29 0%, #665116 50%, #28200b 100%)",
     deepBg: "#1f1908",

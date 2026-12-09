@@ -150,7 +150,7 @@ function WhyChooseUs({ activeSlide }) {
               className="relative z-20 cursor-pointer transition-all duration-500 ease-out"
             >
               <img
-                src="/images/Perfume bottle 6.png"
+                src="./images/Perfume bottle 6.png"
                 alt="Hovering perfume bottle"
                 className="h-64 w-56 object-contain mix-blend-screen drop-shadow-[0_24px_50px_rgba(0,0,0,0.95)] sm:h-72 sm:w-64 lg:h-[310px] lg:w-[270px]"
               />
@@ -170,7 +170,7 @@ function WhyChooseUs({ activeSlide }) {
               </div>
 
               <img
-                src="/images/Perfume stage.png"
+                src="./images/Perfume stage.png"
                 alt="Display platform stage"
                 className="relative z-10 h-44 w-full object-contain mix-blend-screen brightness-110 sm:h-52 lg:h-[230px]"
               />
