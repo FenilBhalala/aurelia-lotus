@@ -38,7 +38,7 @@ function AboutSection() {
         <div className="lg:col-span-5">
           <div className="group relative mx-auto max-w-[420px] overflow-hidden rounded-2xl border border-white/15 bg-[#12090C] shadow-[0_20px_55px_rgba(0,0,0,0.8)] lg:max-w-none">
             <img
-              src="/images/side perfume bottle photo.png"
+              src="./images/side perfume bottle photo.png"
               alt="Smoked glass perfume bottle with a natural wood cap resting on a stone slab with dried twigs and sand against a warm terracotta wall"
               className="aspect-square w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
             />
